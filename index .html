@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>خدمات روبیکا | خرید ممبر، فالوور، بازدید</title>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Vazirmatn', sans-serif; }
+    body { background-color: #111; color: #f0f0f0; line-height: 1.6; }
+    header { background: linear-gradient(90deg, #6c63ff, #7f53ac); padding: 2rem; text-align: center; color: #fff; }
+    header h1 { font-size: 3rem; margin-bottom: 0.5rem; }
+    header p { font-size: 1.3rem; }
+    nav { text-align: center; margin-top: 15px; }
+    nav a { background: #fff; color: #6c63ff; padding: 10px 20px; margin: 0 10px; border-radius: 8px; text-decoration: none; font-weight: bold; }
+
+    .services, .features {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; padding: 2rem;
+    }
+    .card {
+      background: #1e1e2f; padding: 1.5rem; border-radius: 15px;
+      box-shadow: 0 0 20px rgba(127,83,172,0.4); transition: 0.3s ease;
+    }
+    .card:hover { transform: translateY(-8px); box-shadow: 0 0 30px rgba(108,99,255,0.5); }
+    .card h3 { color: #a9a1ff; margin-bottom: 0.5rem; }
+    .card p { margin-bottom: 0.5rem; }
+    .price { color: #00ffa1; font-weight: bold; font-size: 1.2rem; }
+
+    .order-section { background: #181828; padding: 2rem; border-radius: 15px; max-width: 700px; margin: 2rem auto; }
+    .order-section h2 { text-align: center; margin-bottom: 1.5rem; color: #9f90ff; font-size: 1.8rem; }
+    form label { display: block; margin-bottom: 0.5rem; }
+    form input, form textarea, form select {
+      width: 100%; padding: 12px; margin-bottom: 1rem;
+      border-radius: 10px; background: #2e2e40; color: #fff; border: none;
+    }
+    form button {
+      background: #6c63ff; color: #fff; padding: 12px;
+      border: none; width: 100%; border-radius: 10px;
+      font-weight: bold; cursor: pointer; transition: 0.3s;
+    }
+    form button:hover { background: #7f53ac; }
+
+    .support {
+      text-align: center; background: #1c1c2c; padding: 2rem; margin-top: 2rem;
+    }
+    .support h2 { color: #a9a1ff; margin-bottom: 1rem; }
+    .support-icons {
+      display: flex; justify-content: center; gap: 30px; margin-top: 1rem;
+    }
+    .support-icons a img {
+      width: 50px; transition: 0.3s;
+    }
+    .support-icons a img:hover { transform: scale(1.1); }
+
+    .footer {
+      text-align: center; padding: 2rem;
+      background: #101018; font-size: 0.9rem; color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>خدمات حرفه‌ای روبیکا</h1>
+    <p>افزایش فالوور، بازدید، ممبر کانال با کیفیت بالا</p>
+    <nav>
+      <a href="#">فارسی</a>
+      <a href="#">English</a>
+    </nav>
+  </header>
+
+  <section class="services">
+    <div class="card">
+      <h3>فالوور روبیکا</h3>
+      <p>افزایش فالوور واقعی و بدون ریزش</p>
+      <p class="price">۸,۰۰۰ تومان / ۱۰۰۰ فالوور</p>
+    </div>
+    <div class="card">
+      <h3>بازدید روبینو</h3>
+      <p>افزایش بازدید برای پست‌های روبینو</p>
+      <p class="price">۵,۰۰۰ تومان / ۱۰,۰۰۰ بازدید</p>
+    </div>
+    <div class="card">
+      <h3>ممبر کانال</h3>
+      <p>ممبر با ماندگاری بالا، بدون ریزش</p>
+      <p class="price">۴۰,۰۰۰ تومان / ۱۰۰۰ نفر</p>
+    </div>
+  </section>
+
+  <section class="order-section">
+    <h2>ثبت سفارش</h2>
+    <form>
+      <label for="service">انتخاب خدمت</label>
+      <select id="service" required>
+        <option>افزایش فالوور روبیکا</option>
+        <option>بازدید پست روبینو</option>
+        <option>ممبر کانال روبیکا</option>
+      </select>
+      <label for="username">نام کاربری روبیکا یا لینک پست</label>
+      <input type="text" id="username" required />
+      <label for="count">تعداد (مثلاً ۱۰۰۰)</label>
+      <input type="number" id="count" required />
+      <label for="note">توضیحات تکمیلی</label>
+      <textarea id="note"></textarea>
+      <button type="submit">ارسال سفارش</button>
+    </form>
+  </section>
+
+  <section class="features">
+    <div class="card">
+      <h3>درگاه پرداخت امن</h3>
+      <p>به‌زودی فعال خواهد شد</p>
+    </div>
+    <div class="card">
+      <h3>ربات اختصاصی سایت</h3>
+      <p>ربات پشتیبانی و ثبت سفارش اتوماتیک به‌زودی فعال می‌شود</p>
+    </div>
+    <div class="card">
+      <h3>گارانتی خدمات</h3>
+      <p>همه خدمات دارای ضمانت کیفیت و تحویل هستند</p>
+    </div>
+  </section>
+
+  <section class="support">
+    <h2>پشتیبانی در روبیکا و تلگرام</h2>
+    <div class="support-icons">
+      <a href="https://rubika.ir/abolfazl_imani1">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Rubika_app_logo.png" alt="Rubika" />
+      </a>
+      <a href="https://t.me/darkweb4485">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" alt="Telegram" />
+      </a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2025 کلیه حقوق متعلق به خدمات روبیکا است | طراحی شده با ❤️</p>
+  </footer>
+</body>
+</html>
