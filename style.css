@@ -1,0 +1,201 @@
+@import url('https://cdn.jsdelivr.net/gh/rastikerdar/vazir-font@v30.1.0/dist/font-face.css');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Vazir', Tahoma, sans-serif;
+  background: #f9f9fb;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  direction: rtl;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+header {
+  background: #e91e63;
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 900;
+}
+
+nav {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.1rem;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #c2185b;
+}
+
+main {
+  margin: 30px 0 60px 0;
+}
+
+section {
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(233,30,99,0.15);
+  margin-bottom: 30px;
+}
+
+section h2 {
+  color: #e91e63;
+  margin-bottom: 22px;
+  font-weight: 900;
+  font-size: 1.8rem;
+  text-align: center;
+}
+
+form label {
+  font-weight: 700;
+  display: block;
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+}
+
+select, input[type="number"] {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 1.1rem;
+  border-radius: 10px;
+  border: 2px solid #ddd;
+  margin-bottom: 20px;
+  transition: border-color 0.3s ease;
+}
+
+select:focus, input[type="number"]:focus {
+  outline: none;
+  border-color: #e91e63;
+}
+
+#price {
+  font-weight: 900;
+  font-size: 1.3rem;
+  color: #e91e63;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+button {
+  width: 100%;
+  background: #e91e63;
+  border: none;
+  padding: 14px 0;
+  font-size: 1.2rem;
+  color: #fff;
+  font-weight: 900;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background: #c2185b;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+table th, table td {
+  border: 1.5px solid #ddd;
+  padding: 12px 10px;
+  text-align: center;
+  font-size: 1rem;
+}
+
+table th {
+  background: #fce4ec;
+  color: #c2185b;
+}
+
+table td button {
+  background: #c2185b;
+  border: none;
+  padding: 6px 12px;
+  color: #fff;
+  font-weight: 700;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+table td button:hover {
+  background: #a31544;
+}
+
+#noOrders {
+  text-align: center;
+  margin-top: 18px;
+  color: #999;
+  font-size: 1.1rem;
+}
+
+#support ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 12px;
+  text-align: center;
+}
+
+#support ul li {
+  margin: 12px 0;
+}
+
+#support a {
+  color: #e91e63;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+
+#support a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  background: #e91e63;
+  color: white;
+  padding: 14px 0;
+  font-weight: 700;
+  text-align: center;
+  font-size: 1rem;
+  box-shadow: 0 -3px 10px rgba(0,0,0,0.15);
+}
+
+@media (max-width: 700px) {
+  nav {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
